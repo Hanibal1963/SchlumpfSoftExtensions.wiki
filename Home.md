@@ -1,1 +1,2 @@
-Welcome to the SchlumpfSoftExtensions wiki!
+# Willkommen im SchlumpfSoftExtensions wiki
+
